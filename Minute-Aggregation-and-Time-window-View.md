@@ -1,4 +1,4 @@
-`
+```
 SELECT date_trunc('day', datetime) AS "Day" , count(*) AS "No. of users"
 FROM readings
 GROUP BY 1
@@ -18,4 +18,4 @@ WHERE quality_check_id = 0
   AND datetime <= '2017-05-31 23:59:59'
 GROUP BY datetime_minute,device,sensor
 ORDER BY datetime_minute ASC;
-`
+```
